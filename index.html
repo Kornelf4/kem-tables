@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kard és Mágia kidobó app</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+    <h1>Kard és Mágia kidobó app</h1>
+    <div id="subDContainer">
+        <div id="tableListDiv" class="mainDivision">
+            <div class="divisionTitle">Elérhető táblázatok</div>
+            <div class="buttonList">
+                <label class="importWrapper">
+                    <input type="file" value="Importálás" accept=".csv" id="importInput1">
+                    Importálás és az aktuális táblázatok eldobása
+                </label>
+                <label class="importWrapper">
+                    <input type="file" value="Importálás" accept=".csv" id="importInput2">
+                    Importálás és az aktuális táblázatok megtartása
+                </label>
+            </div>
+            <div id="tableListContainer" class="resContainer">
+            </div>
+        </div>
+        <div id="latestResult" class="mainDivision">
+            <div class="divisionTitle">Utolsó eredmény</div>
+            <div class="buttonList">
+                <input type="button" value="Másolás" id="copyLatest">
+                <input type="button" value="Törlés" id="delLatest">
+            </div>
+            <div id="latestResultContainer" class="resContainer"></div>
+        </div>
+        <div id="resultHistory" class="mainDivision">
+            <div class="divisionTitle">Legutóbbi eredmények</div>
+            <div class="buttonList">
+                <input type="button" value="Összes másolása" id="copyAll">
+                <input type="button" value="Összes törlése" id="delAll">
+            </div>
+            <div id="resultHistoryContainer" class="resContainer">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<script src="src/import.js"></script>
+<script src="src/export.js"></script>
+<script src="src/cellRun.js"></script>
+<script src="src/table.js"></script>
+<script src="src/result.js"></script>
+<script src="main.js"></script>

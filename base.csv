@@ -1,0 +1,1362 @@
+I v,
+1-100,T(ezüst1) + T(elektrum1) + T(arany1)
+,
+II v,
+1-100,T(ezüst2) + T(elektrum2) + T(arany2)
+,
+III v,
+1-100,T(ezüst3) + T(elektrum3) + T(arany3) + T(drágakő3) + T(műkincs3)
+,
+IV v,
+1-100,T(elektrum4) + T(arany4) + T(drágakő4) + T(műkincs4) + T(mágikus4)
+,
+V v,
+1-100,T(elektrum5) + T(arany5) + T(drágakő5) + T(műkincs5) + T(áruk5) + T(mágikus5)
+,
+VI v,
+1-100,T(arany6) + T(drágakő6) + T(műkincs6) + T(mágikus6)
+,
+VII v,
+1-100,T(ezüst7) + T(elektrum7) + T(arany7) + T(drágakő7) + T(műkincs7) + T(áruk7) + T(mágikus7)
+,
+VIII v,
+1-100,T(ezüst8) + T(elektrum8) + T(arany8) + T(drágakő8) + T(műkincs8) + T(áruk8) + T(mágikus8)
+,
+IX v,
+1-100,T(ezüst9) + T(elektrum9) + T(arany9) + T(drágakő9) + T(műkincs9) + T(áruk9) + T(mágikus9)
+,
+X v,
+1-100,T(ezüst10) + T(elektrum10) + T(arany10) + T(drágakő10) + T(műkincs10) + T(áruk10) + T(mágikus10)
+,
+XI v,
+1-100,T(ezüst11) + T(elektrum11) + T(arany11) + T(drágakő11) + T(műkincs11) + T(áruk11) + T(mágikus11)
+,
+XII v,
+1-100,T(ezüst12) + T(elektrum12) + T(arany12) + T(drágakő12) + T(műkincs12) + T(áruk12) + T(mágikus12)
+,
+,
+ezüst1,
+1-50,Semmi
+51-100,1d6*10 & ezüst;\\
+,
+elektrum1,
+1-50,Semmi
+51-100,3d6 & elektrum;\\
+,
+arany1,
+1-70,Semmi
+71-100,3d6 & arany;\\
+,
+ezüst2,
+1-50,Semmi
+51-100,2d4*10 & ezüst;\\
+,
+elektrum2,
+1-50,Semmi
+51-100,1d6*5 & elektrum;\\
+,
+arany2,
+1-70,Semmi
+71-100,1d6*5 & arany;\\
+,
+ezüst3,
+1-50,Semmi
+51-100,1d6*5 & ezüst;\\
+,
+elektrum3,
+1-50,Semmi
+51-100,1d6*10 & elektrum;\\
+,
+arany3,
+1-75,Semmi
+76-100,2d4*5 & arany;\\
+,
+drágakő3,
+1-85,Semmi
+86-100,T(drágakő) + ;\\
+,
+műkincs3,
+1-90,Semmi
+91-100,Műkincsek: & T(műkincs) + ;\\
+,
+elektrum4,
+1-50,Semmi
+51-100,2d4*50 & elektrum;\\
+,
+arany4,
+1-50,Semmi
+51-100,1d6*50 & arany;\\
+,
+drágakő4,
+1-80,Semmi
+81-100,T(drágakő)x(1d4) + ;\\
+,
+műkincs4,
+1-80,Semmi
+81-100,Műkincsek: & T(műkincs) + ;\\
+,
+mágikus4,
+1-75,Semmi
+76-100,T(mágikus) + ;\\
+,
+elektrum5,
+1-75,semmi
+76-100,1d12*50 & elektrum;\\
+,
+arany5,
+1-50,semmi
+51-100,2d4*50 & arany;\\
+,
+drágakő5,
+1-90,semmi
+91-100,T(drágakő)x(1d4) + ;\\
+,
+műkincs5,
+1-80,semmi
+81-100,Műkincsek: & T(műkincs) + ;\\
+,
+áruk5,
+1-80,semmi
+81-100,Áruk: & T(áruk)x(1d3) + ;\\
+,
+mágikus5,
+1-80,semmi
+81-100,T(mágikus)x(1d2) + ;\\
+,
+arany6,
+1-50,semmi
+51-100,2d4*50 & arany;\\
+,
+drágakő6,
+1-80,semmi
+81-100,T(drágakő)x(1d4) + ;\\
+,
+műkincs6,
+1-75,semmi
+76-100,Műkincsek: & T(műkincs) + ;\\
+,
+mágikus6,
+1-60,semmi
+61-100,T(mágikus)x(1d3) + ;\\
+,
+ezüst7,
+1-50,semmi
+51-100,1d6*100 & ezüst;\\
+,
+elektrum7,
+1-50,semmi
+51-100,2d6*50 & elektrum;\\
+,
+arany7,
+1-50,semmi
+51-100,2d6*50 & arany;\\
+,
+drágakő7,
+1-80,semmi
+81-100,T(drágakő)x(1d4) + ;\\
+,
+műkincs7,
+1-75,semmi
+76-100,Műkincsek: & T(műkincs)x(1d2) + ;\\
+,
+áruk7,
+1-70,semmi
+71-100,Áruk: & T(áruk)x(1d3) + ;\\
+,
+mágikus7,
+1-75,semmi
+76-100,T(mágikus)x(1d3) + ;\\
+,
+ezüst8,
+1-50,semmi
+51-100,1d6*100 & ezüst;\\
+,
+elektrum8,
+1-50,semmi
+51-100,2d4*100 & elektrum;\\
+,
+arany8,
+1-60,semmi
+61-100,2d4*100 & arany;\\
+,
+drágakő8,
+1-70,semmi
+71-100,T(drágakő)x(1d6) + ;\\
+,
+műkincs8,
+1-75,semmi
+76-100,Műkincsek: & T(műkincs)x(1d3) + ;\\
+,
+áruk8,
+1-60,semmi
+61-100,Áruk: & T(áruk)x(1d4) + ;\\
+,
+mágikus8,
+1-75,semmi
+76-100,T(mágikus)x(1d4) + ;\\
+,
+ezüst9,
+1-70,semmi
+71-100,2d4*500 & ezüst;\\
+,
+elektrum9,
+1-80,semmi
+81-100,2d4*500 & elektrum;\\
+,
+arany9,
+1-50,semmi
+51-100,2d4*100 & arany;\\
+,
+drágakő9,
+1-70,semmi
+71-100,T(drágakő)x(1d6) + ;\\
+,
+műkincs9,
+1-70,semmi
+71-100,Műkincsek: & T(műkincs)x(1d3) + ;\\
+,
+áruk9,
+1-50,semmi
+51-100,Áruk: & T(áruk)x(1d4) + ;\\
+,
+mágikus9,
+1-70,semmi
+71-100,T(mágikus)x(1d6) + ;\\
+,
+ezüst10,
+1-65,semmi
+66-100,1d6*500 & ezüst;\\
+,
+elektrum10,
+1-65,semmi
+66-100,1d12*500 & elektrum;\\
+,
+arany10,
+1-65,semmi
+66-100,3d4*100 & arany;\\
+,
+drágakő10,
+1-50,semmi
+51-100,T(drágakő)x(1d8) + ;\\
+,
+műkincs10,
+1-75,semmi
+76-100,Műkincsek: & T(műkincs)x(1d4) + ;\\
+,
+áruk10,
+1-50,semmi
+51-100,Áruk: & T(áruk)x(1d6) + ;\\
+,
+mágikus10,
+1-60,semmi
+61-100,T(mágikus)x(1d6+1) + ;\\
+,
+ezüst11,
+1-50,semmi
+51-100,1d4*1000 & ezüst;\\
+,
+elektrum11,
+1-50,semmi
+51-100,1d4*1000 & elektrum;\\
+,
+arany11,
+1-50,semmi
+51-100,1d6*1000 & arany;\\
+,
+drágakő11,
+1-50,semmi
+51-100,T(drágakő)x(1d12) + ;\\
+,
+műkincs11,
+1-70,semmi
+71-100,Műkincsek: & T(műkincs)x(1d6) + ;\\
+,
+áruk11,
+1-50,semmi
+51-100,Áruk: & T(áruk)x(1d6 + 2) + ;\\
+,
+mágikus11,
+1-50,semmi
+51-100,T(mágikus)x(1d6+2) + ;\\
+,
+ezüst12,
+1-50,semmi
+51-100,1d12*1000 & ezüst;\\
+,
+elektrum12,
+1-50,semmi
+51-100,1d12*1000 & elektrum;\\
+,
+arany12,
+1-50,semmi
+51-100,2d6*1000 & arany;\\
+,
+drágakő12,
+1-20,semmi
+21-100,T(drágakő)x(3d6) + ;\\
+,
+műkincs12,
+1-50,semmi
+51-100,Műkincsek: & T(műkincs)x(2d4) + ;\\
+,
+áruk12,
+1-40,semmi
+41-100,Áruk: & T(áruk)x(1d6 + 4) + ;\\
+,
+mágikus12,
+1-20,semmi
+21-100,T(mágikus)x(2d6) + ;\\
+,
+mágikus v,
+1-10,T(kardok)
+11-20,T(másVarázsfegyverek)
+21-25,T(lövedékek)
+26-35,T(páncélokÉsPajzsok)
+36-60,T(varázsitalokOlajokPorok)
+61-75,T(tekercsek)
+76-81,T(pálcákÉsBotok)
+82-87,T(gyűrűk)
+88-100,T(vegyesVarázstárgyak)
+,
+kardok v,
+1-25,_+1_-es & T(kardTipus)
+26-35,_+2_-es & T(kardTipus)
+36-40,_+3_-as & T(kardTipus)
+41-50,_-1_-es & T(kardTipus)
+51-55,_-2_-es & T(kardTipus)
+56-58,_-3_-as & T(kardTipus)
+59-60,Álmok kardja
+61-62,Baglyok kardja
+63,Baziliszkuszok kardja
+64,Békahozó kard
+65,Égető kard
+66-67,Fagykard
+68-69,Feketepenge
+70,Gátak kardja
+71,Háromszor elátkozott kard
+72,Hóhérpenge
+73-74,Káosz kardja
+75-76,Kígyónyelv kard
+77-78,Kor sárkánypengéje
+79-80,A kos fegyverzete
+81,Napkard
+82-83,Négy szél kardja
+84-85,Olívia vívótőrje
+86-87,Oroszlánok pengéje
+88-89,Pharesm kardja
+90,Szerencse kardja
+91-92,Tűzkard
+93-94,Tyr Wulos kardja
+95-97,Vérbarbár kard
+98,Vilet Kanebe kardja
+99-100,Yor köve
+,
+kardTipus v,
+1-15,Fattyúkard
+16-25,Handzsár
+26-35,Rövidkard
+36-40,Rövid gladiuskard
+41-65,Hosszúkard
+66-80,Kétkezes kard
+81-95,Szablya
+96-100,Sarlókard
+,
+másVarázsfegyverek v,
+1-24,_+1_-es & T(fegyverTipus)
+25-34,_+2_-es & T(fegyverTipus)
+35-38,_+3_-as & T(fegyverTipus)
+39-48,_-1_-es & T(fegyverTipus)
+49-52,_-2_-es & T(fegyverTipus)
+53-54,_-3_-as & T(fegyverTipus)
+55-57,Amazon lándzsa _+3
+58-59,Áldott tenger szigonya
+60-61,Átkozott rágalmazó lándzsa 
+62-63,Bronwilt buzogánya
+64-65,Dalnokok íja
+66-68,Fekete bárd
+69-70,Gyilkosok tőre
+71-72,Gyorsaság számszeríja
+73-74,Hollócsőr
+75-76,A keresztesek _+1_-es kétkezes csatabárdja 
+77-78,Kőfaló
+79-80,Mesztek buzogánya
+81-83,Mérgek tőre
+84-86,Rúnafejsze
+87-88,Sötét láng buzogánya
+89-90,Szent buzogány _+1 [disrupt]
+91-92,Szikrapöröly
+93-94,Törpe hajítópöröly _+3
+95-96,Tüzes ostor
+97-98,Ymmu mancsa
+99-100,Zorlán íja
+,
+fegyverTipus v,
+1-8,Alabárd
+09-10,Vasalt bot
+11-20,Buzogány
+21-26,Láncosbuzogány
+27-36,Csatabárd
+37-41,Kétkezes csatabárd
+42-44,Fejsze
+45-49,Rövidíj
+50-56,Hosszúíj
+57-63,Visszacsapóíj
+64-67,Harci kalapács
+68-69,Kétkezes kalapács
+70-79,Lándzsa
+80-84,Számszeríj
+85-86,Nehéz számszeríj
+87-90,Szigony
+91-100,Tőr
+,
+lövedékek v,
+1-25,_+1_-es nyilak [ + 3d10 + ]
+26-40,_+2_-es nyilak [ + 2d10 + ]
+41-45,_+3_-as nyilak [ + 1d10 + ]
+46-60,_+1_-es számszeríjvesszők [ + 3d10 + ]
+61-67,_+2_-es számszeríjvesszők [ + 2d10 + ]
+68-70,_+3_-as számszeríjvesszők [ + 1d10 + ]
+71-80,_+1_-es parittyakövek [ + 3d10 + ]
+81-83,Ag nyilai [ + 1d10 + ]
+84-85,Békehozó [ + 1d3+1 + ]
+86-88,Borotvakő [ + 2d10 + ]
+89-91,Éjszaka nyilai [ + 1d3+1 + ]
+92-93,Kilences
+94-96,Kővesszők [ + 1d10 + ]
+97-98,Medúzakövek [ + 1d10 + ]
+99-100,Yulan szegei [ + 1d10 + ]
+,
+páncélokÉsPajzsok v,
+1-30,_+1_-es & T(páncélTipus)
+31-50,_+2_-es & T(páncélTipus)
+51-55,_+3_-as & T(páncélTipus)
+56-65,_+1_-es & T(pajzsTipus)
+66-71,_+2_-es & T(pajzsTipus)
+72-74,_+3_-as & T(pajzsTipus)
+75-84,_-1_-es & T(páncélTipus)
+85-91,_-2_-es & T(páncélTipus)
+92-94,_-3_-as & T(páncélTipus)
+95-97,_-1_-es & T(pajzsTipus)
+98-99,_-2_-es & T(pajzsTipus)
+100,_-3_-as & T(pajzsTipus)
+,
+páncélTipus v,
+1-15,Bőrpáncél
+16-20,Kivert bőrpáncél
+21-30,Linothorax páncél
+31-50,Láncing
+51-55,Pikkelypáncél
+56-70,Láncvért
+71-80,Mellvért
+81-85,Lorica musculata páncél
+86-90,Szalagvért
+91-100,Lemezvért
+,
+varázsitalokOlajokPorok v,
+1-3,Áldás olaja
+4-5,Átváltoztatás itala
+6-7,Betegség gyógyítása ital
+8-9,Bénítás megszüntetése olaj
+10-11,Csontpor [ + (1d4+1) + ]
+12,Eltűnés pora [ + 1d3 + ]
+13-14,ESP olaja
+15-17,Esszencia [ + 1d6 + ]
+18,Fekete özvegy pora
+19-20,Felfedés pora [ + (1d4+1) + ]
+21-22,Felvértezettség itala
+23,Fulladás pora
+24-25,Gázforma itala
+26-27,Gyorsítás itala
+28-34,Gyógyital [kisebb sebek]
+35-37,Gyógyital [közepes sebek]
+38-39,Gyógyital [súlyos sebek]
+40,Hősiesség itala
+41,Igazság itala
+42,Ifjúság itala
+43-44,Khalil Azim pora
+45-46,Kicsinyítés itala
+47-48,Levitáció itala
+49,Lélekcsapda itala
+50-55,Méreg [ + 1d6 + ]
+56-57,Méreg semlegesítése
+58-59,Méreg lelassítása
+60,Mung pora [ + (1d4+1) + ]
+61,Napfény pora [ + 1d6 + ]
+62-64,Óriáserő itala
+65,Örök idők olaja
+66-67,Pókmászás itala
+68-69,Polimorfizáció itala
+70-71,Ragyogás itala
+72-73,Repülés itala
+74-75,Rozsdapor
+76-77,Savbomba
+78-79,Síkosság olaja
+80-81,Szárazság pora
+82-85,Szenteltvíz [ + 2d6 + ]
+86-87,Szerelmi bájital
+88,Téboly itala
+89,Teremtés pora [ + 2d6 + ]
+90,Titánerő itala
+91-92,Tüzes lehellet itala
+93-94,Tűzbomba
+95-96,Víziók itala
+97-98,Yag Amnun pora [ + 1d6 + ]
+99-100,Zamosz hidrokreátor pora [ + (2d6+3) + ]
+,
+tekercsek v,
+1-70,varázstekercs[ + T(varázslatok) + ]
+71-75,varázstekercs[ Átok ]
+76-80,varázstekercs[ Démoni nevek ]
+81-90,tekercs[ Kincses térkép ]
+91-100,Varázskönyv
+,
+varázslatok v,
+1-30,<papi varázslatok> + T(pap + T(varázslatSzint))x(1d6)
+31-80,<varázslói varázslatok> + T(varázsló + T(varázslatSzint))x(1d6)
+81-100,<illuzionista varázslatok> + T(illuzionista + T(varázslatSzint))x(1d6)
+,
+varázslatSzint,
+1-10,1d2
+11-30,1d3
+31-55,1d2+1
+56-70,1d3+1
+71-85,1d2+2
+86-95,1d3+2
+96-100,1d2+3
+,
+pálcákÉsBotok v,
+1-6,Bénítás pálcája
+7-10,Bűvölés pálcája
+11-14,Erdőségek botja
+15-20,Érzékelés pálcája
+21-25,Félelem pálcája
+26-27,Fény botja
+28-29,Fonnyasztás botja
+30-31,Gúzsbakötő
+32-33,Gyógyítás pálcája
+34-35,Halottidézők botja
+36-37,Idézés pálcája
+38-40,Illúziók pálcája
+41-42,Jég botja
+43,Kapuk botja
+44-46,Kígyók botja
+47-48,Kövek botja
+49-52,Mellor botja
+53-55,Mocsár pálcája
+56-57,Pátriárkák botja
+58-61,Polimorfizáció pálcája
+62-63,Szél botja
+64-65,Szemfényvesztők pálcája
+66-67,Templomok botja
+68,Tűz botja
+69-73,Tűzgolyók pálcája
+74-77,Ütés botja
+78-87,Varázslövedékek pálcája
+88-94,Varázstörés pálcája
+95-100,Villámok pálcája
+,
+gyűrűk v,
+1-4,Békák gyűrűje
+5-9,Csillagok gyűrűje
+10-13,Dzsinnek gyűrűje
+14-18,Elmepajzs gyűrűje
+19-20,Erőpajzs gyűrűje
+21-26,Gyógyítás gyűrűje
+27-29,Kapuk gyűrűje
+30-31,Kék gyűrűje
+32-33,Kívánságok gyűrűje
+34-36,Kos gyűrűje
+37-38,Láthatatlanság gyűrűje
+39-41,Mágusok gyűrűje
+42-43,Némaság gyűrűje
+44-46,Por gyűrűje
+47-48,Szabad mozgás gyűrűje
+49-53,Szellemek gyűrűje
+54-58,Telekinézis gyűrűje
+59-63,Tollhullás gyűrűje
+64-68,Tűzvédelem gyűrűje
+69-72,Utazók gyűrűje
+73-76,Ügyetlenség gyűrűje
+77-78,Üstökös gyűrűje
+79-80,Varázslatfordítás gyűrűje
+81-95,Védelem gyűrűje
+96-100,Vízalatti légzés gyűrűje
+,
+vegyesVarázstárgyak v,
+1-33,T(vegyes1)
+34-66,T(vegyes2)
+67-100,T(vegyes3)
+,
+vegyes1,
+1-2,Agosztén feje
+3-6,Alvilágba utazás amulettje
+7-10,Árnyéklámpás
+11-13,Átkok palackja
+14-20,Átoktábla
+21-23,Bebörtönzés kristálygömbje
+24-25,Bebörtönzés medálja
+26-33,Befolyástól védő medál
+34-36,Csillagkristály
+37-40,Csomós amulett
+41-43,Démonok könyve
+44,Ellentétek tükre
+45-47,Éjszaka korsója
+48-51,Ellentétes jellem sisakja
+52-53,Élet amulettje
+54,Ezer év doboza
+55-56,Ezerszemű köntös
+57-64,Ezüst kereszt
+65-69,ESP medál
+70-72,Falánk zsák
+73-76,Fekete párduc köpenye
+77-80,Felderítés és érzékelés amulettje
+81-88,Felderítéstől és érzékeléstől védő amulett
+89-91,Feltámasztás rózsája
+92-93,Feneketlen zsák
+94,Férgek könyve
+95-97,Fojtogató nyaklánc
+98-100,Füstölgő palack
+,
+vegyes2,
+1-4,Halott ember haja
+5-7,Halotti lepel
+8-10,Helyes út pálcája
+11-13,Holtak keze
+14-16,Hübrisz koronája
+17-19,Idézés háromlábja
+20-24,Invokáció gyertyája
+25,Ifritek füstölője
+26-28,Iskar tükre
+29-32,Iszonyatos halált okozó szkarabeusz
+33-36,Jóskő
+37-38,Kecskelábú cipők
+39-41,Kisebb urak figurái [ + 1d4 + ]
+42-43,Kőbálvány szemei
+44-46,Ködkürt
+47-49,Kőgörgeteg zsákja
+50-53,Kőkecske
+54-56,Kolonckő
+57-58,Korok kürtje
+59,Kozmikus kocka
+60-61,Kristálygömb
+62-64,Kristályhipnózis gömbje
+65-69,Különös illatok parázstartója
+70-71,Levelek ingje
+72-74,Levitáló cipők
+75,Lélekcsapda tükör
+76-79,Mászás kötele
+80-84,Mechanikus szolga
+85-89,Meditatív füstölő
+90,Megsemmisítés gömbje
+91-95,Méregtől védő amulett
+96-97,Mérgezett köpeny
+98-100,Narcissus tükre
+,
+vegyes3,
+1-4,Óriáserő kesztyű
+5-9,Orvosságos zacskó
+10-11,Pókok palástja
+12-13,Pusztító kürt
+14-15,Repülő szőnyeg
+16-18,Rettenetes rothadás talizmánja
+19-22,Sírok ingája
+23-24,Szellemek palackja
+25-26,Szellemek tükre
+27-29,Szélzsák
+30-31,Szentek könyve
+32-36,Szentségtelen gyolcs [ + (1d4+1) + ]
+37-39,Szétválasztás prizmája
+40,Telepátia sisakja
+41-44,Thog gyökerei [ + (1d6+1) + ]
+45-47,Tolvajfogó kötél
+48-49,Tűzgolyók nyaklánca
+50-52,Tűzkürt
+53-56,Ultrarealitás szemei
+57-58,Urmurak üstje
+59-61,Vadak köve
+62-63,Valhalla kürtje
+64-66,Varázsitalok lombikja
+67-69,Varázskulcs
+70,Vaspalack
+71-75,Védelmező szkarabeusz
+76-82,Védő karpánt
+83-90,Védőköpeny
+91-93,Védtelenné tévő karpánt
+94,Villódzó színek köntöse
+95-100,Vízöntő korsó
+,
+műkincs v,
+1-5,amulett & T(műkincsÉrték) + at
+6-8,csat & T(műkincsÉrték) + at
+9-11,falikárpit & T(műkincsÉrték) + at
+12-15,fegyver & T(műkincsÉrték) + at
+16-18,fejpánt & T(műkincsÉrték) + at
+19-21,fülbevaló & T(műkincsÉrték) + at
+22-23,gömb & T(műkincsÉrték) + at
+24-28,gyűrű & T(műkincsÉrték) + at
+29-31,idol & T(műkincsÉrték) + at
+32,jogar & T(műkincsÉrték) + at
+33-37,karkötő & T(műkincsÉrték) + at
+38-40,karpánt & T(műkincsÉrték) + at
+41,korona & T(műkincsÉrték) + at
+42-46,korsó & T(műkincsÉrték) + at
+47-48,könyv & T(műkincsÉrték) + at
+49-53,kupa & T(műkincsÉrték) + at
+54,láda & T(műkincsÉrték) + at
+55-59,lánc & T(műkincsÉrték) + at
+60-62,medál & T(műkincsÉrték) + at
+63-66,nyaklánc & T(műkincsÉrték) + at
+67,parázstartó & T(műkincsÉrték) + at
+68-72,szelence & T(műkincsÉrték) + at
+73-77,szent szimbólum & T(műkincsÉrték) + at
+78-80,szobrocska & T(műkincsÉrték) + at
+81-84,szőnyeg & T(műkincsÉrték) + at
+85-87,tál & T(műkincsÉrték) + at
+88-89,tekercs & T(műkincsÉrték) + at
+90-93,tőr & T(műkincsÉrték) + at
+94-96,tükör & T(műkincsÉrték) + at
+97-98,tű & T(műkincsÉrték) + at
+99-100,zeneszerszám & T(műkincsÉrték) + at
+,
+műkincsÉrték,
+1-20,1d10*5
+21-50,1d10*10
+51-70,1d10*50
+71-85,1d6*100
+86-95,1d6*500
+96-100,1d6*1000
+,
+áruk v,
+1-85,T(általánosÁruk) & 1d6 * 100 + at
+86-100,T(speciálisTul) & T(speciálisÁruk) & 1d6 * 100 + at
+,
+általánosÁruk,
+1-10,állatok
+11-20,anyagok
+21-30,edények és házi felszerelés
+31-33,egzotikus anyagok
+34-38,eszközök
+39-44,fegyverek és páncélok
+45-49,fűszerek
+50-51,kincs
+52-53,különös tárgyak
+54-58,műkincsek
+59-68,olaj vagy viasz
+69-74,rabszolgák
+75-84,szesz vagy drogok
+85-97,szövet
+98-100,vallásos felszerelés
+,
+speciálisTul,
+1,T(speciálisTul) & T(speciálisÁruk) & festménye
+2,T(évszaki)
+3,T(szín)
+4,T(szín)
+5,T(szín)
+6,afrodiziákus
+7,áldozati
+8,anti
+9,antik
+10,aranyozott
+11,árnyékos
+12,avantgárd
+13,avas
+14,baljós
+15,balzsamozott
+16,béka
+17,bélyegzett
+18,betiltott
+19,birodalmi
+20,borostyán
+21,buja
+22,bűzlő
+23,csempészett
+24,derengő
+25,divatos
+26,dobozos
+27,durva
+28,egzotikus
+29,eretnek
+30,erotikus
+31,eufória
+32,fakó
+33,fenséges
+34,festett
+35,festett
+36,finomított
+37,foltos
+38,formátlan
+39,földmélyi
+40,groteszk
+41,gyík
+42,hamis
+43,hamisított
+44,hercegi
+45,hibás
+46,hieratikus
+47,hold
+48,idegen
+49,illatos
+50,illatosított
+51,illegális
+52,jelképes
+53,kereskedelmi
+54,kígyó
+55,kozmikus
+56,kövült
+57,különös
+58,lakkozott
+59,lepecsételt
+60,licenszált
+61,madár
+62,megjelölt
+63,mesés
+64,miniatűr
+65,misztikus
+66,modern
+67,nap
+68,nemes
+69,ócska
+70,olajozott
+71,pária
+72,préselt
+73,primitív
+74,rabszolga
+75,rikító
+76,rituális
+77,rovar
+78,rovott
+79,rusztikus
+80,sárkány
+81,silány
+82,sír
+83,sötét
+84,szárított
+85,szent
+86,szentségtelen
+87,szertartásos
+88,szivárvány
+89,technológiai
+90,temetkezési
+91,tilalmas
+92,tökéletes
+93,törött
+94,történelemelőtti
+95,túlméretezett
+96,utánzat
+97,ünnepi
+98,veszedelmes
+99,világos
+100,zsírozott
+,
+szín,
+1-10,vérvörös
+11-20,vihakék
+21-30,mélységzöld
+31-40,sárga
+41-50,fekete
+51-60,fehér
+61-70,szürke
+71-80,ibolya
+81-90,okker
+91-100,tengerkék
+,
+évszaki,
+1-25,tavaszi
+26-50,nyári
+51-75,őszi
+76-100,téli
+,
+speciálisÁruk,
+1,agyagtáblák
+2,aromák
+3,balzsam
+4,bor
+5,botok
+6,bőr
+7,bundák
+8,bútorok
+9,buzogányok
+10,cukor
+11,csengők
+12,csizmák
+13,csontok
+14,csövek
+15,diók
+16,díszek
+17,dobok
+18,dobozok
+19,ecet
+20,eszközök
+21,esszenciák
+22,evőeszközök
+23,faragványok
+24,faragványok
+25,fátylak
+26,fejékek
+27,felszerelés
+28,felszerelés
+29,fémlemezek
+30,fosszíliák
+31,füstölő
+32,fűszerek
+33,gabona
+34,gázok
+35,gömbök
+36,gúlák
+37,gyanta
+38,gyapjú
+39,gyógyfüvek
+40,hal
+41,hálók
+42,halszósz
+43,hasábok
+44,hússzárítmány
+45,idolok
+46,kaftánok
+47,kannák
+48,kardok
+49,kárpitok
+50,kátrány
+51,kerámiák
+52,kitömött állatok
+53,koponyák
+54,korongok
+55,korsók
+56,köpenyek
+57,kötelek
+58,lándzsák
+59,maradványok
+60,múmiák
+61,nedvek
+62,olajok
+63,öntvények
+64,pajzsok
+65,páncélzat
+66,papirusz
+67,párnák
+68,pecsétek
+69,pergamen
+70,pigmentek
+71,pollen
+72,porok
+73,rongyok
+74,rudak
+75,salak
+76,sípok
+77,sók
+78,sör
+79,szárítmányok
+80,szemkanalak
+81,szén
+82,szerszámok
+83,szesz
+84,színanyagok
+85,szobrok
+86,szőnyegek
+87,szőrmék
+88,táblák
+89,tálak
+90,tányérok
+91,tetemek
+92,textil
+93,tinta
+94,tömbök
+95,üvegtárgyak
+96,vázák
+97,viasz
+98,zászlók
+99,zeneszerszámok
+100,zselé
+,
+pap1,
+1-15,Áldás vagy Rontás
+16-20,Élőholtak érzékelése
+21-25,Félelem okozása
+26-35,Gonosz érzékelése vagy Jó érzékelése
+36-55,Kisebb sebek gyógyítása vagy Kisebb sebek okozása
+56-60,Menedék
+61-75,Parancsvarázs
+76-90,Szenteltvíz teremtése
+96-100,Védelem az elemektől
+,
+pap2,
+1-10,Bénítás vagy Bénítás megszüntetése
+11-15,Bűvölés érzékelése vagy Bűvölés elfedése
+16-25,Csendvarázs
+26-40,Közepes sebek gyógyítása vagy Közepes sebek okozása
+41-50,Megbabonázás
+51-60,Méreg lelassítása
+61-65,Nyelvek beszélése
+66-80,Ómen
+81-85,Porördög
+86-90,Reverzió
+91-95,Szellemfegyver
+96-100,Wyvernőr
+,
+pap3,
+1-10,Átok vagy Átok eltávolítása
+11-20,Beszéd a holtakkal
+21-25,Betegség vagy Betegség gyógyítása
+26-30,Gonosztól védő kör vagy Jótól védő kör
+31-40,Holtak animálása
+41-45,Ima
+46-55,Mágia megszüntetése
+56-60,Örök fény vagy Örök sötétség
+61-65,Perzselő fény
+66-75,Súlyos sebek gyógyítása vagy Súlyos sebek okozása
+76-80,Szélfal
+81-85,Tárgy meglelése vagy Tárgy elrejtése
+86-90,Vakság vagy süketség okozása vagy gyógyítása
+91-95,Védőrúna
+96-100,Vízalatti légzés
+,
+pap4,
+1-10,Botból kígyók
+11-20,Felruházás
+21-45,Jóslás
+46-60,Kritikus sebek gyógyítása vagy Kritikus sebek okozása
+61-70,Megidézés
+71-85,Méreg vagy Méreg semlegesítése
+86-90,Ördögűzés
+91-95,Üzenetek küldése
+96-100,Víz irányítása
+,
+pap5,
+1-10,Eggyéválás
+11-15,Feltámasztás
+16-20,Gonosz megszüntetése vagy Jó megszüntetése
+21-30,Halálos ujj
+31-40,Igazlátás
+41-45,Az istenek ereje
+46-50,A kő szolgálata
+51-65,Küldetés
+66-75,Síkok közötti utazás
+76-90,Tűzcsapás
+91-100,Vezeklés
+,
+varázsló1,
+1-10,Altatás
+11-18,Azonosítás
+19-23,Félelem okozása
+24-28,Hasbeszélés
+29-36,Lángoló kezek
+37-42,Láthatatlan szolga
+43-45,Láthatatlanság érzékelése
+46-50,Növelés vagy Zsugorítás
+51-54,Nyxalon mágikus aurája
+55-60,Pajzsvarázs
+61-63,Pókmászás
+64-67,Sokkoló érintés
+68-74,Személyi bűbáj
+75-80,Tellark lebegő korongja
+81-84,Trollhullás
+85-88,Ugrás
+89-96,Varázslövedék
+97-100,Védelem a gonosztól vagy Védelem a jótól
+,
+varázsló2,
+1-4,Erő
+5-7,Fantomkéz
+8-15,Gondolatok érzékelése
+16-19,Gyengítő sugár
+20-27,Hipnotikus minta
+28-31,Késleltetett kimerülés
+32-38,Kopogtatás vagy Kapu lezárása
+39-46,Lángoló gömb
+47-53,Levitáció
+54-59,Mjoln savas lövedéke
+60-62,Nyelvek beszélése
+63-65,Örök fény vagy Örök sötétség
+66-69,Pókháló
+70-72,Reverzió
+73-77,Szélroham
+78-80,Tar_-Narog rettentő nevetése
+81-84,Tárgy meglelése vagy Tárgy elrejtése
+85-88,Tárgyak átalakítása
+89-95,Tükörképmás
+96-100,Varázsszáj
+,
+varázsló3,
+1-4,Bénítás
+5-7,Ellinger emlékezetvesztése
+8-11,Gázforma
+12-15,Gonosztól védő kör vagy Jótól védő kör
+16-20,Gyorsítás vagy Lassítás
+21-25,Holtak animálása
+26-28,A kígyó jele
+29-32,Kisebb illúzió
+33-35,Láthatatlanság
+36-41,Mágia megszüntetése
+42-45,Mjoln multiplikált lövedékei
+46-49,Repülés
+50-52,Robbanó rúnák
+53-56,Sugallat
+57-58,Szélfal
+59-62,Szörnyidézés I.
+63-65,Tar_-Narog tébolyult tarantellája
+66-71,Távollátás vagy hallás
+72-78,Tűzgolyó
+79-83,Vámpirikus érintés
+84-87,Védelem a közönséges lövedékektől
+88-93,Villám
+94-96,Vízalatti légzés
+97-100,Yeloun érintése
+,
+varázsló4,
+1-8,Átok vagy Átok eltávolítása
+9-13,Dimenzióajtó
+14-18,Félelem
+19-21,Jégfal
+22-27,Jégvihar
+28-34,Kiáltás
+35-37,A kő szolgálata
+38-40,Mágikus fegyver
+41-43,Összezavarás
+44-49,Polimorfizáció
+50-56,A sebezhetetlenség kisebb gömbje
+57-62,Szörnyek elbűvölése
+63-67,Szörnyidézés II.
+68-72,A tökéletlen tartósítás
+73-74,Tömeges átváltoztatás
+75-77,Tűzbűbáj
+78-81,Tűzcsapda
+82-86,Tűzfal
+87-92,Tűzpajzs vagy Fagypajzs
+98-100,Varázsszem
+,
+varázsló5,
+1-5,Álom
+6-8,Árnyak megidézése
+9-11,Bel-Nazír védelmező keze
+12-14,Elementál megidézése
+15-17,Ellinger elmetörlése
+18-21,Erőfal
+22-27,Fagyos kúp
+28-29,Falon átlépés
+30-34,Gyilkos felhő
+35-36,Kiterjesztés
+37-38,Kőből iszap vagy Iszapból kő
+39-43,Kőfal
+44-46,Kőformázás
+47-52,Küldetés
+53-54,Légies víz
+55-58,Mu-Aradon bestiája
+59-62,Oolar ideje
+63-64,A rettenetes mélységi varázslat
+65-67,Síkok közötti utazás
+68-72,Síkokon túli kontaktus
+73-77,Szörnyek megbénítása
+78-80,Szörnyidézés III.
+81-86,Telekinézis
+87-90,Teleport
+91-93,Tértorzítás
+94-97,Varázskancsó
+98-100,Vasfal
+,
+illuzionista1,
+1-10,Hangillúzió
+11-30,Hipnózis
+31-50,Kisebb illúzió
+51-55,Nyxalon mágikus aurája
+56-65,Ködfal
+66-70,Mágia érzékelése
+71-75,Mágia olvasása
+76-85,Önmegváltoztatás
+86-95,Színes permet
+96-100,Tekintettükrözés
+,
+illuzionista2,
+1-7,Azonosítás
+8-12,Eltérítés
+13-16,Háborítatlanság
+17-23,Hasbeszélés
+24-33,Hipnotikus minta
+34-58,Illúzió
+59-66,Ködfelhő
+67-72,Láthatatlanság
+73-77,Omár kínos tévedése
+78-87,Tükörképmás
+88-93,Vakság vagy süketség
+94-100,Varázsszáj
+,
+illuzionista3,
+1-5,Árnyékajtó
+6-12,Félelem
+13-20,Hallucináció területe
+21-25,Illúziófal
+26-29,Illúzióírás
+30-34,Illúzió megszüntetése
+35-38,Infúzió
+39-43,IOUN kövei
+44-48,A legyőzhetetlen képmás
+49-68,Nagyobb illúzió
+69-73,Örök fény vagy Örök sötétség
+74-80,Paralízis
+81-95,Sugallat
+96-100,Ylam_-Ylam vörös varázslata
+,
+illuzionista4,
+1-10,Álom
+11-20,Árnyékszörnyek
+21-25,Érzelmek vihara
+26-35,Fantáziagyilkos
+36-40,Fejlesztett láthatatlanság
+41-43,A jövedelmező szem
+44-48,Kimerültség megszüntetése
+49-56,Kisebb teremtés
+57-63,Lankwiler nagyobb krisztalogenezise
+64-69,Mágia megszüntetése
+70-76,Színek hálója
+77-86,Szivárványszínű minta
+87-90,Tolvajok alkonya
+91-93,Tömeges átváltoztatás
+94-100,Ylam-Ylam csengettyűi
+,
+illuzionista5,
+1-10,Árnyak megidézése
+11-15,Árnyékmágia
+16-25,Félárnyékszörnyek
+26-35,Hipnopoláris fal
+36-45,Igazlátás
+46-55,Lankwiler prizmatikus lövedéke
+56-60,Megálmodás
+61-75,Permanens illúzió
+76-85,Programozott illúzió
+86-95,Síkokon túli kontaktus
+96-100,Útvesztő
+,
+druida1,
+1-15,Állatok barátja
+16-25,Jóbogyó vagy Rosszbogyó
+26-35,Ködfal
+36-45,Körülfonás
+46-50,Mágia érzékelése
+51-55,Mágia olvasása
+56-65,Menedék
+66-75,Növelés vagy Zsugorítás
+76-85,Tündértűz
+86-95,Varázsfurkós
+96-100,Védelem az elemektől
+,
+druida2,
+1-5,Állati hírnök
+6-15,Állatok és növények meglelése
+16-20,Állatok megbabonázása
+21-30,Beszéd az állatokkal
+31-35,Faformázás
+36-45,Fémhevítés
+46-50,Kéregbőr
+51-65,Kisebb sebek gyógyítása vagy Kisebb sebek okozása
+66-70,Ködfelhő
+71-75,Lángpenge
+76-85,Méreg lelassítása
+86-90,Ómen
+91-95,Porördög
+96-100,Szélroham
+,
+druida3,
+1-8,Állatok megidézése I.
+9-16,Átok vagy Átok eltávolítása
+17-21,Azonosítás
+22-27,Beszéd a növényekkel
+28-33,Betegség vagy Betegség gyógyítása
+34-39,Kőalak
+40-49,Közepes sebek gyógyítása vagy Közepes sebek okozása
+50-57,Méreg vagy Méreg semlegesítése
+58-65,Növénynövesztés
+66-73,Perzselő fény
+74-81,Szélfal
+82-87,Vakság vagy Süketség gyógyítása vagy okozása
+88-95,Villám szólítása
+96-100,Vízalatti légzés
+,
+druida4,
+1-10,Állatok megidézése II.
+11-20,Az erdők kapuja
+21-40,Jóslás
+41-50,A kő szolgálata
+51-60,Mágia megszüntetése
+64-70,Rovarvész
+71-80,Szivárvány
+81-90,Tömeges átváltoztatás
+91-100,Víz irányítása
+,
+druida5,
+1-10,Állatok megidézése III.
+11-20,Eggyéválás
+21-30,Elementál megidézése
+31-45,Kőből iszap vagy Iszapból kő
+46-55,Kőformázás
+56-65,A szelek ura
+66-75,Tövisfal
+76-90,Tűzfal
+91-100,Tűzmagvak
+,
+pajzsTipus,
+1-25,kis fa pajzs
+26-50,nagy fa pajzs
+51-75,kis fém pajzs
+76-100,nagy fém pajzs
+,
+drágakő v,
+1-4,rubin & 1d6 * 1000 & at
+5-8,T(gyémántszín) & gyémánt & 1d6 * 1000 & at
+9-12,smaragd & 1d6 * 1000 & at
+13-16,T(zafírszín) & zafír & 1d6 * 500 & at
+17-20,T(korundszín) & korund & 1d6 * 500 & at
+21-24,T(opálszín) & opál & 1d6 * 500 & at
+25-28,topáz & 1d6 * 500 & at
+29-32,T(gránátszín) & gránát & 1d6 * 100 & at
+33-36,akvamarin & 1d6 * 100 & at
+37-40,jáde & 1d6 * 100 & at
+41-44,ametiszt & 1d6 * 100 & at
+45-48,borostyán & 1d6 * 100 & at
+49-52,cirkon & 1d10 * 10 & at
+53-56,T(kvarcszín) & kvarc & 1d10 * 10 & at
+57-60,hegyikristály & 1d10 * 10 & at
+61-64,T(gyöngyszín) & gyöngy & 1d6 * 100 & at
+65-68,ónix & 1d10 * 10 & at
+69-72,holdkő & 1d10 * 10 & at
+73-76,jáspis & 1d10 * 10 & at
+77-80,vérkő & 1d10 * 10 & at
+81-84,rodokrozit & 1d10 * 5 & at
+85-88,igazgyöngy & 1d10 * 5 & at
+89-92,tigrisszem & 1d10 * 5 & at
+93-96,obszidián & 1d10 * 5 & at
+97-100,lazurit & 1d10 * 5 & at
+,
+opálszín,
+1-40,fehér
+41-80,fekete
+81-100,tűz
+,
+korundszín,
+1-50,tüzes sárga
+51-100,lila
+,
+zafírszín,
+1-70,kék
+71-100,csillógó fekete
+,
+gyémántszín,
+1-65,kékesfehér
+66-75,rózsaszín
+76-90,kék
+91-100,sárgás
+,
+kvarcszín,
+1-35,világoskék
+36-70,kék
+71-85,rózsaszín
+86-100,szürkés
+,
+gyöngyszín,
+1-50,fehér
+51-70,arany
+71-85,rózsaszín
+86-100,ezüst
+,
+gránátszín,
+1-50,vörös
+51-100,zöldesbarna

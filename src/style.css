@@ -157,3 +157,19 @@ input[type="file"] {
     text-align: center;
     font-size: calc(1vw + 0.7vh + 0.7vmin);
 }
+@media screen and (orientation: portrait) {
+    #subDContainer {
+        display: block;
+    }
+    .mainDivision {
+        width: unset !important;
+        height: 50%;
+    }
+    body, html {
+        overflow-y: scroll;
+        scrollbar-width: none;
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    }
+}

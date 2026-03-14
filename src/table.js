@@ -20,7 +20,9 @@ class Table {
             this.htmlRef.innerText = this.name;
             this.htmlRef.onclick = () => {
                 let res = this.run();
-                displayResult(res.replace(/semmi(, )?/ig, "").replaceAll("\\", "\n"));
+                let resStr = res.replace(/semmi(, )?/ig, "").replaceAll("\\", "\n");
+                resStr = resStr == "" ? "Semmi" : resStr;
+                displayResult(resStr);
             }
             document.getElementById("tableListContainer").appendChild(this.htmlRef);
         }

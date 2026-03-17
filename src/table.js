@@ -10,10 +10,18 @@ class Cell {
     }
 }
 class Table {
-    constructor(name, cells, isVisible) {
+    constructor(name, cells, isVisible, tableGroup) {
         this.name = name;
         this.cells = cells;
         this.isVisible = isVisible;
+        this.tableGroup = tableGroup;
+        //this.display();
+        if (tableGroups[tableGroup]?.[this.name]) {
+            tableGroups[tableGroup]?.[this.name].remove();
+        }
+        tableGroups[tableGroup][this.name] = this;
+    }
+    display() {
         if (this.isVisible) {
             this.htmlRef = document.createElement("div");
             this.htmlRef.classList.add("tableElem");
@@ -26,14 +34,10 @@ class Table {
             }
             document.getElementById("tableListContainer").appendChild(this.htmlRef);
         }
-        if (tables[this.name]) {
-            tables[this.name].remove();
-        }
-        tables[this.name] = this;
     }
     remove() {
         if (this.isVisible) this.htmlRef.remove();
-        delete tables[this.name];
+        delete tableGroups[this.tableGroup][this.name];
     }
     run() {
         let rand = Math.floor(Math.random() * 100) + 1;

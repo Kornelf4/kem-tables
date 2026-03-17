@@ -7,14 +7,19 @@
     <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
-    <h1>Kard és Mágia kidobó app</h1>
+    <div class="headerBar">
+        <select id="tableGroupInput">
+                <option value="base"></option>
+        </select>
+        <div id="mainTitle">Kard és Mágia kidobó app</div>
+    </div>
     <div id="subDContainer">
         <div id="tableListDiv" class="mainDivision">
             <div class="divisionTitle">Elérhető táblázatok</div>
             <div class="buttonList">
                 <label class="importWrapper">
                     <input type="file" value="Importálás" accept=".csv" id="importInput1">
-                    Importálás és az aktuális táblázatok eldobása
+                    Importálás új tábázatcsoportba
                 </label>
                 <label class="importWrapper">
                     <input type="file" value="Importálás" accept=".csv" id="importInput2">

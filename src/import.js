@@ -1,4 +1,4 @@
-function addTablesFromString(raw) {
+function addTablesFromString(raw, tableGroup) {
   let splitParts = raw.split(/[\r\n,]/g).filter((a) => a != "");
   let cellBuffer = [];
   let prevName = splitParts[0];
@@ -10,31 +10,32 @@ function addTablesFromString(raw) {
       cellBuffer.push(new Cell(currMin, currMax, currCont));
       i += 1;
     } else {
-      new Table(prevName.split(" ")[0], cellBuffer, prevName.endsWith(" v"));
+      new Table(prevName.split(" ")[0], cellBuffer, prevName.endsWith(" v"), tableGroup);
       cellBuffer = [];
       prevName = splitParts[i];
     }
     if (i == splitParts.length - 1) {
-      new Table(prevName.split(" ")[0], cellBuffer, prevName.endsWith(" v"));
+      new Table(prevName.split(" ")[0], cellBuffer, prevName.endsWith(" v"), tableGroup);
       cellBuffer = [];
       prevName = splitParts[i];
     }
   }
 }
-document.getElementById("importInput2").addEventListener("change", function () {
+document.getElementById("importInput2").addEventListener("change", function (e) {
   let fr = new FileReader();
   fr.onload = function () {
-    addTablesFromString(fr.result);
+    addTablesFromString(fr.result, currentTableGroup);
   }
   fr.readAsText(this.files[0]);
 })
-document.getElementById("importInput1").addEventListener("change", function () {
+document.getElementById("importInput1").addEventListener("change", function (e) {
   let fr = new FileReader();
   fr.onload = function () {
-    for (i in tables) {
-      tables[i].remove();
-    }
-    addTablesFromString(fr.result);
+    //for (i in tables) {
+    //  tables[i].remove();
+    //}
+    addTableGroup(e.target.files[0].name);
+    addTablesFromString(fr.result, e.target.files[0].name);
   }
   fr.readAsText(this.files[0]);
 })

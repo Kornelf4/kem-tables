@@ -17,7 +17,7 @@ function rep(func, amount) {
     return result;
 }
 function T(tableName) {
-    return tables[tableName].run();
+    return tableGroups[currentTableGroup][tableName].run();
 }
 function cellRun(instructionString) {
     let codeString = instructionString;

@@ -1,0 +1,38 @@
+html, body {
+  background-color: black;
+  color: white;
+}
+body {
+  margin: 1%;
+  border: 5px solid grey;
+  border-radius: 5px;
+  position: relative;
+  padding: 1%;
+  font-size: calc(0.8vw + 0.6vh + 0.8vmin);
+}
+.mainTitle {
+  margin: 2%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1%;
+  width: 80%;
+  border: 5px solid white;
+  border-radius: 5px;
+  text-align: center; 
+  font-size: calc(1.2vw + 1.2vh + 1.2vmin);
+  text-decoration-line: underline;
+  text-decoration-style: double;
+}
+.interestingText {
+  font-size: calc(0.8vw + 0.8vh + 0.8vmin);
+  font-style: italic;
+  display: inline-block;
+  text-decoration-line: none;
+  text-decoration-style: none;
+}
+table, tr, td {
+  border: 5px solid grey;
+}
+.inv {
+  color: black;
+}

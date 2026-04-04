@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Táblázat dokumentáció</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mainTitle">
+      Digitális kidobótáblázatok létrehozása <br>
+      <div class="interestingText">
+        Avagy hogyan válhtunk a sors mesterévé
+      </div>
+</div>
+    Ezt a projectet azért kezdtem el, mert meg akarom könnyíteni (és lényegesen felgyorsítani) a mesélők dolgát a Véletlen találkozások vagy Kincsek táblázat használatában - vagy bármilyen véletlen-kidobótálázat használatában általánosságban. <br>
+    Eredetileg Kard és Mágia szerepjáték kincsek táblázathoz készült, de kis munkával lényegében bármilyen kidobótáblázat megvalósítható benne. <br>
+    És ez a lényege és legnagyobb előnye: bárki készíthet hozzá egyedi táblázatokat, például:
+    <ul>
+      <li>Véletlen találkozások vagy kincsek egy egyedi helyszínhez vagy kalandhoz</li>
+      <li>Helyszín tulajdonságok</li>
+      <li>Érdekes kalandhátterek</li>
+      <li>Procedurális NPC kinézetek, viselkedések, héttérsztorik</li>
+      <li>A lehetőségek határtalanok...</li>
+    </ul>
+    Akkor hát kezdjük. Nem lesz szükség előzetes programozási tudásra.<br><br>
+    Először nyiss meg egy táblázatkezelő programot, például Google Táblázatok (ezt a google drive-on találod meg), de bármi megfelel, ami képes .csv fájlt exportálni.
+    Egy ilyen fájl több táblázatot tartalmaz, amelyek képesek lesznek egymással interaktálni. A tálázat fájl első sorának első cellájában szerepejen a táblázatcsoport neve (például: Kincsek, Véletlen találkosások, Falfestmények Kyryon kriptáiban) - nem muszáj nagybetűvel kezdeni és tartalmazhat szóközt. <br>
+    Általánosságban elmondható, hogy a táblázatokban bárhol lehet megyar betűket és negybetűket használni tetszőlegesen, viszont a szóközökre még később visszatérek. Viszont vesszőt közvetlenül nem lehet használni sehol, mert az exportáláskor a különböző cellák vesszővel elválasztva jelennek meg, így több vessző hibát okozna. Viszont # a jel a kimenetekben és a táblázatnevekben vesszővel lesz helyettesítve.<br>
+    A táblázatcsoport neve utáni sorokban következnek a táblázatok. <br>
+    Most pedig nézzük meg, hogyy egy táblázat hogyan épül fel.<br>
+    <ul>
+      <li>Az első sor első cellájába a táblázat neve és egyéb adatok kerülnek.</li>
+      <li>Következő sorokba a táblázat sorai kerülnek.</li>
+      <li>A táblázat egy sora két cellából áll:</li>
+      <ul>
+        <li>Az első celláben a kidobás feltétele van. Például: ha a kidobás feltétele 1-25, akkor abban az esetben választja ki a mellette lévő értéket ha táblázat végrehajtásakor kidobott dobás értéke 1 és 25 között van (vagy egyenlő)</li>
+        <li>A második cellában a kiválasztandó érték található. Bővebben erről később.</li>
+      </ul>
+      <li>A táblázat elméletben tetszőleges mennyiségű sorból állhat. (De például a cellák intervallumai nem fedhetik egymást.)</li>
+    </ul>
+    A táblázatoknak két fő tipusa van:
+    <ul>
+      <li>Főtáblázat: fontosabb táblázatok, amelyekből közvetlenül lehet dobni a bal oldalon szereplő menü segítségével. Érdemes minél kevesebb főtáblázatot létrehozni, csak azok legyenek főtáblázatok, amelyek valószínűleg kelleni fognak a kaland során. (Például: troll kincse - csak ha a kalandben szerepel troll) <br>
+        A főtáblázatok első sora - táblázat neve így néz ki: <br>
+        Először a táblázat neve, amivel a többi táblázat tud rá hivatkozni (Például: varázslóKincse), ebben nem használhatsz szóközt. <br>
+        Ezután egy szóköz, majd egy v betű (ez jelzi, hogy a táblázat főtáblázat, vagyis futtatható manuálisan) azután még egy szóköz. <br>
+        Végül a táblázat megjelítési neve következik, ebben használhatsz szóközt (Például: Varázsló kincse) és bármilyen speciális karaktert, ez a név fog szerepelni a menüben. Ha nincs megadva, akkor a hivatkozási néven fog megjelenni<br>
+      </li>
+      <li>Melléktáblázat: olyan táblázatok amelyek csak más táblázatok meg felelő műküdéséhez kellenek. (Például: áru értéke, drágakő színe) <br>
+        Csak a táblázat neve, amivel a többi táblázat tud rá hivatkozni (Például: drágakőÉrték), ebben nem használhatsz szóközt. <br>
+      </li>
+    </ul>
+    Minden táblázat után ki kell hagyni egy üres sort, és azután lehet új táblázatot kezdeni. <br>
+    Itt van a formális és rövidített definíciója egy táblázatcsoportnak, így kell kinéznie egy fájlnak: <br>
+    <table>
+      <tr><td>[Tábázatcsoport neve]</td><td></td></tr>
+      <tr><td>[választóDobás?] [táblázatNeve] [v?] [Táblázat neve?]</td><td></td></tr>
+      <tr>
+        <td>választóFeltétel</td>
+        <td>kidobottÉrték</td>
+      </tr>
+      <tr>
+        <td>választóFeltétel</td>
+        <td>kidobottÉrték</td>
+      </tr>
+      <tr>
+        <td>...</td>
+        <td>...</td>
+      </tr>
+      <tr><td class="inv">.</td><td class="inv">.</td></tr>
+      <tr><td>[választóDobás?] [táblázatNeve] [v?] [Táblázat neve?]</td><td></td></tr>
+      <tr>
+        <td>...</td>
+        <td>...</td>
+      </tr>
+      <tr><td>...</td><td></td></tr>
+    </table>
+    Táblázatcsoport neve: Tartalmazhat bármilyen karaktereket, szóközt is. Például: Véletlen találkozások az elemi síkon <br>
+    VálasztóDobás: opcionális. Megváltoztatja a táblázat futtatásakor, hogy milyen kockadobás alapján valásztja ki az értéket. A kockadobásokat így lehet definiálni: [kockák szám]d[kockák oldalainak száma], később bővebben. Például: 2d6<br>
+    táblázatNeve:  nem tartalmazhat szóközt. <br>
+    Ha a táblázat manuálisan futtatható, ha a neve után v szerepel. <br>
+    Táblázat neve: ha a név után v szerepel, meg kell adni agy megjelenítási nevet. Tartalmazhat szóközt. <br>
+    Választófeltétel: egy intervallum, és ha a választódobás abban az intervallumban van, akkor kiválasztja a mellette lévő cellában lévő eredményt. <br>
+    <br>
+    <br>
+    Példa egy alapvető, egyszerű táblázatra:
+    <table>
+      <tr><td>Első táblázatcsoport</td><td></td></tr>
+      <tr>
+        <td>1d4 fegyverTábla v Fegyverek</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>1-2</td>
+        <td>Kard</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Balta</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Buzogány</td>
+      </tr>
+    </table>
+    Eddig szerintem elég egyértelmű. Ha lefuttatjuk ezt a táblázatot, először 1d4-et kidobja a program, majd az alapján kiválaszt egy értéket, és azt kiírja. Ha az eredmény 1 vagy 2, a táblázat kimenete Kard, ha ez eredmény 3, akkor Balta, és így tovább.<br>
+    Hogy kiprobálhasd gyakorlatban, írd be excel-be vagy google táblázatokba, exportáld .csv fájl-ként, az eredeti kidobó app-ban válaszd ki a "Táblázatcsoport importálasa" opciót, és válaszd ki az exportált .csv fájlt. <br>
+    Most az importált táblázatcsoport lesz kiválasztva ("Első táblázatcsoport" néven), és mint látod egyetlen látható táblázat van, "Fegyverek" néven. Arra kattintva lefuttathatod.
+    <br>
+    <br>
+    Be kell vallanom, hogy ez így még nem túl érdekes. Szóval itt van még pár hasznos trükk, ammellyel igazán interaktívvá és hasznossá teheted a táblázataidat:
+    <h2>Matemetika</h2>
+    Matematikai műveleteket, és zárójeleket használhatsz egy egyértelmű úton, például:
+    <table>
+      <tr><td>Matematika</td><td></td></tr>
+      <tr>
+        <td>1d1 m v Matemetika</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>4 * (2 + 1 / 3)</td>
+      </tr>
+    </table>
+    Ez a táblázat mindig 9.33-at fog kiírni. <br>
+    Minden tizedes törtet két tizedesjegyre kerekít. <br>
+    Két perjellel tudsz egészosztást végrehajtani, például: 3 // 2 kimenete 1. <br>
+    Az 1d1 azt jelenti, hogy az egyetlen lehetséges dobás az 1. Ez a szintaxis akkor lehet hasznos, ha ki szeretnél probálni valamit.<br>
+    Továbbiakban nem fogom kiírni az egész táblázatot, amikor nem muszáj, csak az adott cella eredményét. <br>
+    <h2>Kötőjel és egyéb szimbólumok</h2>
+    A plusz vagy minusz jel kétértelmű lehet: a pluszt összeadásként vagy szövegként, a kötőjelet szövegként vagy kivonásként lehet értelmezni.
+    Ha egy utasítást vagy operátort szövegként szeretnél használni, _ jelet kell mellé írni (természetesen csak a lefuttatandó cellákban). Példák:
+    +1-es kard: 
+    szöveges pluszjel és kötőjel, így írható: _+_-es kard
+    jing-jang amulett: jing_-jang amulett
+    Kardok & pajzsok: Kardok _& pajzsok
+    <br>
+    <br>
+    Természetesen az alsóvonások az eredményben nem fognak megjelenni.
+    <h2>Zárójelek</h2>
+    A kerek zárójel a műveletek sorrendjék szabályozza, és ha szöveges zárójelet szeretnél használni, szögletes zárójelet kell használnod, de ez a végső kimenetben rendes zárójelekre lesznek kicserélve. <br>
+    Példa: Kard [10 arany] esetén a kimenet Kard (10 arany)
+    <h2>Vesszők</h2>
+    Rendes vesszőket nem használhatsz sehol a fájlban teknikai okokból, de a #-jel szöveges vesszőként fog szerepelni mind a kimenetben és táblázatnevekben. <br>
+    Példa: "Varázsitalok# porok" esetén kimenet "Varázsitalok, porok"
+    <h2>Szöveg ősszefűzési módok</h2>
+    Ha az ősszeadást két nem szám értéken vagy egy szám és egy nem szám értéken használod, akkor csak simán összerakja a két szöveget, példa: <br>
+    Arany + kard esetén kimenet Aranykard <br>
+    Szöveg + (3 - 1) esetén kimenet Szöveg2 <br><br>
+    "And" jellel hasonlóképpen tudsz összefűzni szöveget, csak automatikusan szóközt rak a két szöveg közé, példa: <br>
+    Szörnyek & kincsek ugyanaz, mint Szörnyek +   + kincsek vagyis "Szörnyek, kincsek" <br><br>
+    Kettő "and" jellel vesszőt és szóközt tudsz beszúrni két szöveg közé, például: <br>
+    Kék && Piros esetén eredmény Kék, Piros. <br><br>
+    <h2>Új sor</h2>
+    Szövegben könnyen használhatsz új sort a \\ segítségével. Ez nem egy operátor, henem szöveg ezért nem szüksékes összefűzést használni.
+    Például lánc\\kard esetén a kimenet: <br>
+    lánc <br>
+    kard
+    <h2>Kockadobások</h2>
+    Az eredményekben is használhatsz kockákat, már ismert úton. Példa: <br><br>
+    2d100 + 50 & aranytallér, dob 2d100 kockával, hozzáad ötvenet, és az eredmény után szóközzel hozzáfűzi az "aranytallér" szöveget.<br>
+    <h2>Másik táblázatok meghívása</h2>
+    Amikor végrehajt egy táblázatcellát, benne meg végre lehet hajtani más táblázatokat, és behelyettesíteni a visszatérési éréküket oda, ahol meg lettek hívva. Így tudsz meghívni táblázatokat: T(a táblázat hivatkozási neve). <br>
+    Itt van egy példa:
+    <table>
+      <tr><td>Táblázatok meghívása</td><td></td></tr>
+      <tr><td>1d1 drágakőÉrtékkel v Drágakő</td><td></td></tr>
+      <tr><td>1</td><td>T(drágakőTipus) & 3d100 & aranytallér</td></tr>
+      <tr><td class="inv">.</td><td class="inv">.</td></tr>
+      <tr><td>1d3 drágakőTipus</td><td></td></tr>
+      <tr><td>1</td><td>Gyémánt</td></tr>
+      <tr><td>2</td><td>Rubin</td></tr>
+      <tr><td>1</td><td>Zafír</td></tr>
+    </table>
+    Ebben az esetben a Drágakő táblázat futtatásakor a táblázat meghívja a drágakőTipus nevű rejtett táblázatot, ami kidobja a drágakő tipusát, és ezt a kimenetet az első táblázatot behelyettesíti a T(drágakőTipus) helyére. <br>
+    Ezután ehhez az értékehez hozzáfűz egy random értéket és az "aranytallér" szöveget szóközzetl elválasztva a már említett módon. <br>
+    És a meghívott táblázatok is meghívhatnak más táblázatokat bármilyen mélységben. Akár még egy táblázat saját magát is meghívhatja (nem tudom, ez hol lehet hasznos), bár ez 1d1-es táblázat esetén biztosan végtelen ciklushoz vezet. <br>
+    A T melletti zárójelben bármilyen utasítássorozat lehet ami szöveggel tér vissza, például T(varázs + tekercs) meghívja a varázstekercs nevű táblázatot. <br>
+    <h2>Értékek ismétlése</h2>
+    Most pedig nézzük meg hogy hogyan lehet például 3-szor dobni a kardok táblázatból. <br>
+    Így néz ki a szintaxis: T(táblázatNév)x(ismétlés mennyisége), vagy (utasítások)x(ismétlés mennyisége) <br>
+    Tehát például: <br>
+    (arany)x(3) esetén a kimenet: arany, arany, arany <br>
+    T(drágakő)x(1d6) esetén a meghívjuk a drágakő nezű táblázatot 1d6-szor és a kimeneteket vesszővel elvélaszjuk. <br>
+    Pillanatnyilag mindig vesszővel választja el az ismételt elemeket, de lehet, hogy később ez is konfigurálható lesz.<br>
+    <h2>"Semmi" használata a kimenetben</h2>
+    A végső kimenetben a "Semmi" szó összes előfordulása törölve lesz. <br>
+    Semmi esetén kimenet "".
+    <h2>Utószó</h2>
+    Most már tudsz mindent ami szükséges egy komplex kodobótáblázat létrehozásához, bár a tapasztalat is fontos, mert ez így még igazán kuszának tűnhet. <br>
+    Itt van egy összefoglaló:
+    <table>
+      <tr>
+        <td>+</td>
+        <td>Szöveg vagy számok összeadása</td>
+      </tr>
+      <tr>
+        <td>+, -, *, /, //</td>
+        <td>Használható matematikai műveletek</td>
+      </tr>
+      <tr>
+        <td>&</td>
+        <td>Szöveg összefűzése szóközzel</td>
+      </tr>
+      <tr>
+        <td>&&</td>
+        <td>Szöveg összefűzése vesszővel és szóközzel</td>
+      </tr>
+      <tr>
+        <td>\\</td>
+        <td>Szövegesd új sor</td>
+      </tr>
+      <tr>
+        <td>_</td>
+        <td>A mellette lévő szöveg vagy operátor szövegként</td>
+      </tr>
+      <tr>
+        <td>adb</td>
+        <td>b oldalú kockával a-szor dobunk, és összeadjuk az eredményeket</td>
+      </tr>
+      <tr>
+        <td>[]</td>
+        <td>Kimenetben kerek zárójelként fog szerepelni</td>
+      </tr>
+      <tr>
+        <td>T(táblázatNév)</td>
+        <td>táblázatNév nevű táblázat meghívása, és kimenetének behelyettesítése</td>
+      </tr>
+      <tr>
+        <td>(utasítás)x(mennyiség)</td>
+        <td>utasítés ismétlése mennyiség-szer, és kimenetei elválasztása vesszővel</td>
+      </tr>
+      <tr>
+        <td>Semmi</td>
+        <td>A kimenetben törlődik</td>
+      </tr>
+    </table>
+    Szükséged lehet még példákra, hogy ez mind hogyan működik együtt, tehát íme, <a href="https://docs.google.com/spreadsheets/d/1ttrj_s0-1qVBqkSjf_kGfGCQTzGzfVCv/edit?usp=drive_link&ouid=113247687279333806126&rtpof=true&sd=true">itt</a> van a beépíttett kincskidobó táblázatcsoportjának fájlja <br>
+    Azt hiszem, elég tág határokat hagytam annak hogy mi lehetséges, miközben megpróbáltam, hogy a módszer minél kevésbé nézzen ki úgy mint egy programnyelv. <br>
+    <br>
+    <div class="interestingText">
+    Most pedig menj, és írj valamit. A sors a te kezedben van.
+    </div>
+</body>
+</html>

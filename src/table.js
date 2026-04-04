@@ -10,11 +10,14 @@ class Cell {
     }
 }
 class Table {
-    constructor(name, cells, isVisible, tableGroup) {
+    constructor(name, cells, isVisible, tableGroup, diceN, diceSides, displayName) {
         this.name = name;
         this.cells = cells;
         this.isVisible = isVisible;
         this.tableGroup = tableGroup;
+        this.diceSides = diceSides;
+        this.diceN = diceN;
+        this.displayName = displayName;
         //this.display();
         if (tableGroups[tableGroup]?.[this.name]) {
             tableGroups[tableGroup]?.[this.name].remove();
@@ -25,7 +28,7 @@ class Table {
         if (this.isVisible) {
             this.htmlRef = document.createElement("div");
             this.htmlRef.classList.add("tableElem");
-            this.htmlRef.innerText = this.name;
+            this.htmlRef.innerText = (this.displayName ?? this.name).replaceAll("#", ",");
             this.htmlRef.onclick = () => {
                 let res = this.run();
                 let resStr = res.replace(/semmi(, )?/ig, "").replaceAll("\\", "\n");
@@ -40,7 +43,7 @@ class Table {
         delete tableGroups[this.tableGroup][this.name];
     }
     run() {
-        let rand = Math.floor(Math.random() * 100) + 1;
+        let rand = dice(this.diceN, this.diceSides);
         for (let i = 0; i < this.cells.length; i++) {
             if ((this.cells[i].min <= rand && this.cells[i].max >= rand) || (this.cells[i].min == rand && this.cells[i].max === undefined)) {
                 return this.cells[i].run();

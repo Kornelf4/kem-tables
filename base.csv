@@ -1,3 +1,4 @@
+Kincsek,
 I v,
 1-100,T(ezüst1) + T(elektrum1) + T(arany1)
 ,
@@ -307,7 +308,7 @@ mágikus12,
 1-20,semmi
 21-100,T(mágikus)x(2d6) + ;\\
 ,
-mágikus v,
+mágikus v Mágikus,
 1-10,T(kardok)
 11-20,T(másVarázsfegyverek)
 21-25,T(lövedékek)
@@ -318,7 +319,7 @@ mágikus v,
 82-87,T(gyűrűk)
 88-100,T(vegyesVarázstárgyak)
 ,
-kardok v,
+kardok v Kardok,
 1-25,_+1_-es & T(kardTipus)
 26-35,_+2_-es & T(kardTipus)
 36-40,_+3_-as & T(kardTipus)
@@ -351,7 +352,7 @@ kardok v,
 98,Vilet Kanebe kardja
 99-100,Yor köve
 ,
-kardTipus v,
+kardTipus,
 1-15,Fattyúkard
 16-25,Handzsár
 26-35,Rövidkard
@@ -361,7 +362,7 @@ kardTipus v,
 81-95,Szablya
 96-100,Sarlókard
 ,
-másVarázsfegyverek v,
+másVarázsfegyverek v Különleges varázsfegyverek,
 1-24,_+1_-es & T(fegyverTipus)
 25-34,_+2_-es & T(fegyverTipus)
 35-38,_+3_-as & T(fegyverTipus)
@@ -390,7 +391,7 @@ másVarázsfegyverek v,
 97-98,Ymmu mancsa
 99-100,Zorlán íja
 ,
-fegyverTipus v,
+fegyverTipus v Fegyver tipusa,
 1-8,Alabárd
 09-10,Vasalt bot
 11-20,Buzogány
@@ -409,7 +410,7 @@ fegyverTipus v,
 87-90,Szigony
 91-100,Tőr
 ,
-lövedékek v,
+lövedékek v Lövedékek,
 1-25,_+1_-es nyilak [ + 3d10 + ]
 26-40,_+2_-es nyilak [ + 2d10 + ]
 41-45,_+3_-as nyilak [ + 1d10 + ]
@@ -426,7 +427,7 @@ lövedékek v,
 97-98,Medúzakövek [ + 1d10 + ]
 99-100,Yulan szegei [ + 1d10 + ]
 ,
-páncélokÉsPajzsok v,
+páncélokÉsPajzsok v Páncélok és Pajzsok,
 1-30,_+1_-es & T(páncélTipus)
 31-50,_+2_-es & T(páncélTipus)
 51-55,_+3_-as & T(páncélTipus)
@@ -440,7 +441,7 @@ páncélokÉsPajzsok v,
 98-99,_-2_-es & T(pajzsTipus)
 100,_-3_-as & T(pajzsTipus)
 ,
-páncélTipus v,
+páncélTipus v Páncél tipusa,
 1-15,Bőrpáncél
 16-20,Kivert bőrpáncél
 21-30,Linothorax páncél
@@ -452,7 +453,7 @@ páncélTipus v,
 86-90,Szalagvért
 91-100,Lemezvért
 ,
-varázsitalokOlajokPorok v,
+varázsitalokOlajokPorok v Varázsitalok# Olajok és Porok,
 1-3,Áldás olaja
 4-5,Átváltoztatás itala
 6-7,Betegség gyógyítása ital
@@ -503,14 +504,14 @@ varázsitalokOlajokPorok v,
 97-98,Yag Amnun pora [ + 1d6 + ]
 99-100,Zamosz hidrokreátor pora [ + (2d6+3) + ]
 ,
-tekercsek v,
+tekercsek v Tekercsek,
 1-70,varázstekercs[ + T(varázslatok) + ]
 71-75,varázstekercs[ Átok ]
 76-80,varázstekercs[ Démoni nevek ]
 81-90,tekercs[ Kincses térkép ]
 91-100,Varázskönyv
 ,
-varázslatok v,
+varázslatok v Varázslatok,
 1-30,<papi varázslatok> + T(pap + T(varázslatSzint))x(1d6)
 31-80,<varázslói varázslatok> + T(varázsló + T(varázslatSzint))x(1d6)
 81-100,<illuzionista varázslatok> + T(illuzionista + T(varázslatSzint))x(1d6)
@@ -524,7 +525,7 @@ varázslatSzint,
 86-95,1d3+2
 96-100,1d2+3
 ,
-pálcákÉsBotok v,
+pálcákÉsBotok v Pálcák és Botok,
 1-6,Bénítás pálcája
 7-10,Bűvölés pálcája
 11-14,Erdőségek botja
@@ -555,7 +556,7 @@ pálcákÉsBotok v,
 88-94,Varázstörés pálcája
 95-100,Villámok pálcája
 ,
-gyűrűk v,
+gyűrűk v Gyűrűk,
 1-4,Békák gyűrűje
 5-9,Csillagok gyűrűje
 10-13,Dzsinnek gyűrűje
@@ -582,7 +583,7 @@ gyűrűk v,
 81-95,Védelem gyűrűje
 96-100,Vízalatti légzés gyűrűje
 ,
-vegyesVarázstárgyak v,
+vegyesVarázstárgyak v Vegyes Varázstárgyak,
 1-33,T(vegyes1)
 34-66,T(vegyes2)
 67-100,T(vegyes3)
@@ -685,7 +686,7 @@ vegyes3,
 94,Villódzó színek köntöse
 95-100,Vízöntő korsó
 ,
-műkincs v,
+műkincs v Műkincsek,
 1-5,amulett & T(műkincsÉrték) + at
 6-8,csat & T(műkincsÉrték) + at
 9-11,falikárpit & T(műkincsÉrték) + at
@@ -726,7 +727,7 @@ műkincsÉrték,
 86-95,1d6*500
 96-100,1d6*1000
 ,
-áruk v,
+áruk v Áruk,
 1-85,T(általánosÁruk) & 1d6 * 100 + at
 86-100,T(speciálisTul) & T(speciálisÁruk) & 1d6 * 100 + at
 ,
@@ -851,7 +852,7 @@ speciálisTul,
 ,
 szín,
 1-10,vérvörös
-11-20,vihakék
+11-20,viharkék
 21-30,mélységzöld
 31-40,sárga
 41-50,fekete
@@ -1299,7 +1300,7 @@ pajzsTipus,
 51-75,kis fém pajzs
 76-100,nagy fém pajzs
 ,
-drágakő v,
+drágakő v Drágakövek,
 1-4,rubin & 1d6 * 1000 & at
 5-8,T(gyémántszín) & gyémánt & 1d6 * 1000 & at
 9-12,smaragd & 1d6 * 1000 & at

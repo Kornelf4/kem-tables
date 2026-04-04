@@ -5,9 +5,10 @@ var failedCalls = [];
 fetch("base.csv")
   .then(response => response.text())
   .then(text => {
-    addTablesFromString(text, "base.csv");
-    tableGroupSelector.value = "base.csv"
-    setTableG("base.csv");
+    let tableGN = text.split(",")[0]
+    addTableGroup(tableGN);
+    addTablesFromString(text, tableGN);
+    setTableG(tableGN);
   });
 var tableGroupSelector = document.getElementById("tableGroupInput");
 function addTableGroup(name) {
@@ -17,7 +18,6 @@ function addTableGroup(name) {
   tableGroupSelector.appendChild(newOption);
   //tableGroupSelector.value = name;
 }
-addTableGroup("base.csv")
 tableGroupSelector.addEventListener("change", function (e) {
   setTableG(tableGroupSelector.value);
 })
@@ -29,4 +29,5 @@ function setTableG(groupName) {
   for (i in tableGroups[currentTableGroup]) {
     tableGroups[currentTableGroup][i].display();
   }
+  tableGroupSelector.value = groupName;
 }

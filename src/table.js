@@ -46,7 +46,11 @@ class Table {
         let rand = dice(this.diceN, this.diceSides);
         for (let i = 0; i < this.cells.length; i++) {
             if ((this.cells[i].min <= rand && this.cells[i].max >= rand) || (this.cells[i].min == rand && this.cells[i].max === undefined)) {
-                return this.cells[i].run();
+                let ret = this.cells[i].run();
+                if (typeof ret == "object") {
+                    alert(`Hiba történt a ${this.name} nevű táblázat ${this.cells[i].min}-${this.cells[i].max} intervallumú cellájanak futtatásakor.`)
+                }
+                return ret;
             }
         }
     }
